@@ -24,3 +24,6 @@ Solo lectura; no tiene permisos propios.
 
 ## Pendientes vistos al escribir esto (21/10/2026)
 - Código sin uso: `pintarKpis()` (los KPIs nunca se pintan) y el "pulso" del mes, desactivado con `if(false)`.
+
+## Botones por persona (desde el 02/12/2026)
+Bloque `lives-botones` (id `lsBotJs`) en `index.html`; cada pantalla declara sus botones en `window.LS_BOT`. Códigos `RUT-` en `registra_herramientas` (modo `boton`); quién los tiene, en `bot_permisos`; puerta `bot_api`. Se manejan en el Administrador de usuarios. Mientras `libre_hoy` sea verdadero solo anotan el uso, no bloquean. Es candado de pantalla: lo que guarda conserva además su permiso. Si se cambia el texto, id u `onclick` de un botón, revisar su selector.
